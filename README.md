@@ -4,7 +4,8 @@
 [Source Code Pro (renamed to SF Mono)](screenshots/scp.svg)
 ![SourceCodePro as SF Mono](screenshots/scp.png)
 
-[CodeSC (for terminal 中英2:1 regular only)](screenshots/codesc.svg)
+[DuoCode (for terminal 中英2:1 regular only)](screenshots/codesc.svg)
+> DuoCode — A strict 2:1 CJK-to-Latin monospace font built for terminals.
 ![CodeSC (for terminal 中英2:1 regular only)](screenshots/codesc.png)
 
 ### Best fonts for programming
