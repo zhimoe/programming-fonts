@@ -1,20 +1,20 @@
 > Buy a 4K+ resolution monitor to overcome your programming font addiction, and get the fucking job done!
 
 ### Screenshots
-[Source Code Pro (renamed to SF Mono)](screenshots/scp.svg)
+Source Code Pro (renamed to SF Mono)
 ![SourceCodePro as SF Mono](screenshots/scp.png)
 
-[DuoCode (for terminal 中英2:1 regular only)](screenshots/codesc.svg)
+DuoCode (for terminal 中英 2:1 regular only)
+![DuoCode (for terminal 中英 2:1 regular only)](screenshots/duocode.png)
 > DuoCode — A strict 2:1 CJK-to-Latin monospace font built for terminals.
-![CodeSC (for terminal 中英2:1 regular only)](screenshots/codesc.png)
 
 ### Best fonts for programming
 1. Aurulent: It looks like it was written by an calligraphy pen, add the missing glyphs from Fira Code, my favorite.
 2. Source Code Pro: Simple and crisp, optimized the 0 1 4 r i l glyphs, make it applies to both prose and coding.
 3. FangSongCode: Source Code Pro with 聚珍新仿，see more on [DIY 中文编程字体](https://zhi.moe/post/programming-font-for-chinese/)。
-4. Fira Code: [Most popular coding font](https://github.com/tonsky/FiraCode), patched with nerd fonts and redesigned the r glyph.
-5. 字语青梅硬笔：手写中文字体，适用于 excalidraw 手画风格的架构图。
-6. Monaspace Argon: programming font from [GitHub Next](https://monaspace.githubnext.com/#learn-more), the goat! 
+4. DuoCode: A strict 2:1 CJK-to-Latin monospace font built for terminals.
+5. Fira Code: [Most popular coding font](https://github.com/tonsky/FiraCode), patched with nerd fonts and redesigned the r glyph.
+6. 字语青梅硬笔：手写中文字体，适用于 excalidraw 手画风格的架构图。
 
 ### Tips:
 1. you can rename the family name by [fontname.py](https://github.com/chrissimpkins/fontname.py):
